@@ -20,6 +20,7 @@ This task implements Non-linear Regression using Kernels, solving the optimizati
  
 ## 3. Stochastic Text Generation
 A natural language processing task that uses Markov-like chains to generate text based on the probability of word sequences.
-- Data Preprocessing: `distinct_words` and `distinct_k_secv` handle tokenization and unique sequence identification using sorting and filtering algorithms.Sequence Mapping:
+- Data Preprocessing: `distinct_words` and `distinct_k_secv` handle tokenization and unique sequence identification using sorting and filtering algorithms.
+- Sequence Mapping:
   - `k_secv`: Constructs k-sized sequences (n-grams) from the input tokens, forming the basis for the stochastic model.
   - `word_idx` and `k_secv_idx`: Implements efficient look-up tables using `containers.Map` (dictionaries). This maps strings to numerical indices, significantly speeding up the probability calculations during text generation.
